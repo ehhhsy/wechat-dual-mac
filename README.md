@@ -1,14 +1,30 @@
-# Mac 微信双开
+<h1 align="center">Mac 微信双开</h1>
 
-用本机已安装的微信创建一个独立分身。默认名称为 **微信双开**，图标为黑色渐变和白色双气泡。原版升级后，运行同一个脚本即可按保存的配置重建。
+<p align="center">用本机微信创建一个独立分身，两个账号同时在线。支持自定义名称、图标和配色。</p>
 
-[直接下载 ZIP](https://github.com/ehhhsy/wechat-dual-mac/archive/refs/heads/main.zip) · [自定义外观](#自定义外观) · [更新与恢复](#更新与恢复)
+<p align="center">
+  <img alt="平台 macOS" src="https://img.shields.io/badge/macOS-Apple%20Silicon-24292f?logo=apple&logoColor=white">
+  <img alt="实测微信 4.2.1" src="https://img.shields.io/badge/%E5%AE%9E%E6%B5%8B%E5%BE%AE%E4%BF%A1-4.2.1-07c160?logo=wechat&logoColor=white">
+  <img alt="技术栈 Zsh、Objective-C 和 C" src="https://img.shields.io/badge/Zsh-Objective--C%20%2B%20C-3468ad">
+  <a href="https://github.com/ehhhsy/wechat-dual-mac/stargazers"><img alt="GitHub 收藏数" src="https://img.shields.io/github/stars/ehhhsy/wechat-dual-mac?style=flat&logo=github&color=e3b341"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ehhhsy/wechat-dual-mac/archive/refs/heads/main.zip"><b>下载 ZIP</b></a> ·
+  <a href="#让-agent-帮你安装">Agent 安装</a> ·
+  <a href="#手动安装">手动安装</a> ·
+  <a href="#自定义外观">自定义外观</a> ·
+  <a href="#更新与恢复">更新与恢复</a> ·
+  <a href="https://github.com/ehhhsy/wechat-dual-mac/issues">反馈问题</a>
+</p>
+
+<p align="center">如果这个工具帮到了你，欢迎点击页面右上角的 <b>⭐ Star</b> 收藏项目。</p>
 
 ## 双开效果
 
-![两个微信账号同时在线，程序坞中黑色分身与绿色原版并排显示](docs/preview.png)
+![两个微信账号在同一台 Mac 上同时运行，联系人和聊天内容已打码](docs/preview.png)
 
-黑色图标是分身，绿色图标是原版。截图已裁剪拼接，联系人和聊天内容已遮挡。
+<p align="center"><img src="docs/dock.png" width="184" alt="程序坞中的微信双开和原版微信"><br>程序坞里的黑色图标是分身，绿色图标是原版。</p>
 
 ## 让 Agent 帮你安装
 
